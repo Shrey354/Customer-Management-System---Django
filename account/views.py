@@ -3,10 +3,10 @@ from django.http import HttpResponse
 
 # Create your views here.
 def home(request):
-    return HttpResponse('Hello')
+    return render(request, 'account/dashboard.html')
 
 def product(request):
-    return HttpResponse('Product Page')
+    return render(request, 'account/product.html')
 
 def customer(request):
-    return HttpResponse('Customer Page')
+    return render(request, 'account/customer.html')
