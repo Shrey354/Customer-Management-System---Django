@@ -1,1 +1,63 @@
+{% extends 'account/main.html' %}
+{%block content%}
+<br>
+<div class="row">
+  <div class="col-sm-4">
+        <div class="card">
+        <div class="card-body" >
+            <h5 class="card-title">Customer</h5>   
+        </div>
+        <hr>
+        <a class='btn btn-primary btn-sm btn-block col-md-4' href=''>Update Customer</a>
+        <br>
+        <a class='btn btn-primary btn-sm btn-block col-md-4' href=''>Delete Customer</a>
+        </div>
+    </div>
 
+  <div class="col-sm-4">
+    <div class="card">
+      <div class="card-body" >
+        <h5 class="card-title">Contact Informationr</h5>   
+      </div>
+      <hr>
+      <p> Email:</p>
+      <p>Phone:</p>
+  </div>
+  <br>
+</div>
+<br>
+
+<div class="col-sm-7">
+    <div class="card">
+      <div class="card-body" >
+        <h5 class="card-title">Total Orders</h5>   
+      </div>
+      <hr>
+     
+  </div>
+ </div>
+<br>
+<hr>
+<div class="form-outline" data-mdb-input-init>
+  <input type="search" id="form1" class="form-control" placeholder="Search query" aria-label="Search" />
+</div>
+
+<div class = 'col-md-10'>
+        <br>
+        <h5>LAST 5 ORDERS</h5>
+        <hr>
+        <div class='card card-body'>
+            <table class='table table-sm'>
+                <tr>
+                    <th></th>
+                    <th>Product</th>
+                    <th>Date Ordered</th>
+                    <th>Status</th>
+                    <th>Update</th>
+                    <th>Remove</th>
+                </tr>
+            </table>
+            
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,15 @@
+    body{
+        background-color: white;
+    
+    }
+    #total-orders{
+        background-color: orange;
+        
+    }
+    #orders-delivered{
+        background-color: orange;
+        
+    }
+    #orders-pending{
+        background-color: orange;
+    }
